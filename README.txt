@@ -19,3 +19,6 @@ Hi Smile Dental Lab - Website
 Name: Hi Smile Dental Lab
 Address: 4 Saad Sadek El Doweny, Saint Fatima, Heliopolis, Cairo
 Phones: 01228393217 / 01033838684 / 01157642743
+
+
+تمت إضافة قسمي التعريف بالمعمل وقائمة الأسعار. الأسعار مدرجة كما ظهرت في الصورة دون افتراض رمز للعملة.

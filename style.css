@@ -145,6 +145,40 @@ button { font: inherit; }
 .modal-number-list a:hover { border-color: #9fd7b8; background: #f7fcf9; }
 .whatsapp-dialog > small { display: block; margin-top: 15px; color: #8b9aab; font-size: 10px; }
 
+
+/* About and price-list sections */
+.about-section { padding-block: 92px 35px; }
+.about-panel {
+  display: grid; grid-template-columns: 180px 1fr; gap: 30px; align-items: center;
+  padding: 35px; border: 1px solid var(--line); border-radius: 24px; background: white;
+  box-shadow: 0 12px 35px rgba(12,54,101,.045);
+}
+.about-mark {
+  width: 150px; aspect-ratio: 1; display: grid; place-items: center; justify-self: center;
+  border-radius: 38px; color: white; background: linear-gradient(145deg, #0b79cf, #073c83);
+  box-shadow: 0 18px 36px rgba(7,86,184,.2); font: 900 42px Arial, sans-serif; letter-spacing: -4px;
+}
+.about-copy h3 { margin: 0 0 10px; color: var(--blue-dark); font-size: 25px; font-weight: 900; }
+.about-copy p { margin: 0 0 12px; color: var(--muted); font-size: 14px; line-height: 2; }
+.about-copy p a { color: var(--blue); font-weight: 900; text-decoration: underline; text-underline-offset: 3px; }
+.about-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.about-tags span { padding: 7px 12px; border-radius: 999px; background: var(--blue-soft); color: var(--blue-dark); font-size: 11px; font-weight: 800; direction: ltr; }
+.about-link { display: inline-flex; gap: 9px; align-items: center; margin-top: 22px; color: var(--red); font-size: 13px; font-weight: 900; }
+.price-section { padding-block: 65px 95px; scroll-margin-top: 24px; }
+.price-table-wrap { overflow: hidden; border: 1px solid var(--line); border-radius: 22px; background: white; box-shadow: 0 15px 42px rgba(12,54,101,.07); }
+.price-table { width: 100%; border-collapse: separate; border-spacing: 0; text-align: right; }
+.price-table thead { color: white; background: linear-gradient(105deg, #073c83, #0872c9); }
+.price-table th { padding: 18px 26px; font-size: 14px; font-weight: 900; }
+.price-table th:last-child, .price-table td:last-child { width: 26%; text-align: center; }
+.price-table td { padding: 14px 26px; border-top: 1px solid #edf1f6; color: var(--ink); font-size: 14px; }
+.price-table tbody tr:nth-child(even) { background: #f7faff; }
+.price-table tbody tr:hover { background: #edf5ff; }
+.price-table td:first-child { direction: ltr; text-align: left; font-weight: 700; }
+.price-table td:last-child { color: var(--blue-dark); font: 900 19px Arial, sans-serif; direction: ltr; }
+.price-service-icon { width: 29px; height: 29px; display: inline-grid; place-items: center; margin-inline-end: 13px; border-radius: 50%; color: white; background: var(--blue); font-size: 13px; vertical-align: middle; }
+.price-note { margin: 0; padding: 15px 22px; border-top: 1px solid var(--line); color: #8492a3; background: #fbfdff; font-size: 11px; text-align: center; }
+.main-nav a[href="#price-list"] { color: var(--blue); font-weight: 900; }
+
 @media (max-width: 850px) {
   .main-nav { gap: 17px; }
   .hero { gap: 20px; min-height: 470px; }
@@ -154,8 +188,8 @@ button { font: inherit; }
 }
 @media (max-width: 650px) {
   .section-wrap, .site-header, .site-footer { width: min(100% - 30px, 520px); }
-  .site-header { min-height: 74px; gap: 10px; }
-  .main-nav { display: none; }
+  .site-header { min-height: 74px; gap: 10px; flex-wrap: wrap; padding-block: 10px; }
+  .main-nav { display: flex; order: 3; width: 100%; justify-content: center; flex-wrap: wrap; gap: 9px 17px; padding: 6px 0 3px; font-size: 11px; }
   .header-cta { padding: 8px 13px; font-size: 12px; }
   .brand-mark { width: 37px; height: 37px; }
   .brand-name strong { font-size: 17px; }
@@ -170,6 +204,21 @@ button { font: inherit; }
   .logo-card img { max-height: 225px; }
   .logo-caption { font-size: 17px; }
   .quick-strip { grid-template-columns: 1fr; padding: 12px 18px; }
+  .about-section { padding-top: 65px; }
+  .about-panel { grid-template-columns: 1fr; gap: 22px; padding: 25px 20px; }
+  .about-mark { width: 105px; border-radius: 28px; font-size: 32px; }
+  .about-copy h3 { text-align: center; font-size: 22px; }
+  .about-copy { text-align: center; }
+  .about-tags { justify-content: center; }
+  .price-section { padding-block: 55px 65px; }
+  .price-table th { padding: 14px 12px; font-size: 12px; }
+  .price-table th:last-child, .price-table td:last-child { width: 28%; }
+  .price-table td { padding: 12px 10px; font-size: 12px; }
+  .price-table td:first-child { white-space: normal; }
+  .price-service-icon { margin-inline-end: 8px; }
+  .price-service-icon { width: 25px; height: 25px; }
+  .price-table td:last-child { font-size: 16px; }
+  .price-note { padding: 13px 12px; font-size: 10px; }
   .quick-item { justify-content: flex-start; padding: 9px 0; }
   .quick-item + .quick-item { border-right: 0; border-top: 1px solid var(--line); }
   .details { padding-block: 70px 55px; }
